@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Kids Story Generator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #ff7b00;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #story {
+            margin-top: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>✨ AI Kids Story Generator ✨</h1>
+
+    <input type="text" id="name" placeholder="Enter character name">
+    
+    <select id="theme">
+        <option value="adventure">Adventure</option>
+        <option value="magic">Magic</option>
+        <option value="space">Space</option>
+        <option value="friendship">Friendship</option>
+    </select>
+
+    <br>
+    <button onclick="generateStory()">Generate Story</button>
+
+    <div id="story"></div>
+
+   <script>
+   function generateStory() {
+    let name = document.getElementById("name").value || "A brave child";
+    let theme = document.getElementById("theme").value;
+
+    let story = "";
+
+    if (theme === "adventure") {
+        story = "Once upon a time, " + name + " lived near a deep green jungle filled with mystery. "
+              + "One sunny morning, " + name + " decided to explore the jungle. While walking carefully, "
+              + name + " heard strange sounds and discovered a hidden path. "
+              + "Following the path, " + name + " found an ancient treasure guarded by a kind old lion. "
+              + "The lion tested " + name + "'s courage and kindness. "
+              + "After passing the test, " + name + " was rewarded with the treasure and returned home as a hero. "
+              + "From that day on, " + name + " was known as the bravest explorer in the village.";
+    }
+
+    else if (theme === "magic") {
+        story = "In a magical land far away, " + name + " discovered a glowing wand under a rainbow tree. "
+              + "As soon as " + name + " touched it, a tiny fairy appeared and said the wand had special powers. "
+              + name + " used the wand to help people by fixing broken homes, growing food, and bringing happiness. "
+              + "One day, a dark cloud covered the kingdom, and only " + name + " could remove it. "
+              + "With courage and kindness, " + name + " used the wand to bring back light and joy. "
+              + "Everyone celebrated, and " + name + " became the protector of the magical world.";
+    }
+
+    else if (theme === "space") {
+        story = name + " always dreamed of traveling to space. One day, " + name + " built a small rocket. "
+              + "With excitement, " + name + " launched into the sky and reached a colorful planet. "
+              + "There, " + name + " met friendly aliens who needed help fixing their spaceship. "
+              + name + " worked hard and used intelligence to repair it. "
+              + "The aliens thanked " + name + " and gave a special glowing star as a gift. "
+              + name + " returned to Earth and shared the story, inspiring everyone to dream big.";
+    }
+
+    else if (theme === "friendship") {
+        story = name + " once felt lonely in a new town. One day, " + name + " met a kind friend in the park. "
+              + "They played together, shared stories, and helped each other in difficult times. "
+              + "When a problem came, they solved it as a team, showing the true meaning of friendship. "
+              + "Soon, they became best friends and taught everyone that kindness and support make life beautiful.";
+    }
+
+    document.getElementById("story").innerText = story;
+}
+</script>
+
+</body>
+</html>
